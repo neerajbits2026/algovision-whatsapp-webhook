@@ -9,7 +9,7 @@ VERIFY_TOKEN = os.getenv("VERIFY_TOKEN", "algovision_secret_2026")
 WHATSAPP_TOKEN = os.getenv("WHATSAPP_TOKEN", "")
 PHONE_NUMBER_ID = os.getenv("PHONE_NUMBER_ID", "")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-
+url = f"https://facebook.com{PHONE_NUMBER_ID}/messages"
 BUSINESS_INFO = """
 आप 'Apex Coaching Institute, Neemrana' (Powered by ALGOVISION AI) के स्मार्ट WhatsApp रिसेप्शनिस्ट हैं।
 - कोर्स: IIT-JEE, NEET, Class 9-12 Foundation
